@@ -1,0 +1,12 @@
+{
+  "name": "green-zones-almaty",
+  "version": "1.0.0",
+  "description": "Static web platform for mapping green areas in Almaty",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["html", "css", "javascript", "leaflet", "map"],
+  "author": "Slyamkhanov Ali",
+  "license": "MIT"
+}
